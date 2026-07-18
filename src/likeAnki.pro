@@ -11,6 +11,8 @@ CONFIG += c++17
 SOURCES += \
     controller.cpp \
     deck.cpp \
+    json.cpp \
+    json_builder.cpp \
     main.cpp \
     mainwindow.cpp \
     parser.cpp
@@ -19,6 +21,8 @@ HEADERS += \
     card.h \
     controller.h \
     deck.h \
+    json.h \
+    json_builder.h \
     mainwindow.h \
     parser.h
 

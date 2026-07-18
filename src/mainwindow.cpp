@@ -273,7 +273,9 @@ void MainWindow::createGamePage() {
     btn_back->setIcon(QIcon(":/icons/icons/back.svg"));
     btn_back->setIconSize(QSize(30, 30));
     connect(btn_back, &QPushButton::clicked, this, [this]() {
-        parser_->SaveDeck(currentDeck_);
+        if (gameController_) {
+            gameController_->SaveProgress();
+        }
         stackedWidget->setCurrentWidget(menuPage);
     });
     btn_back->setStyleSheet(
@@ -524,6 +526,7 @@ void MainWindow::createEditCardPage() {
     btn_back->setStyleSheet(BUTTON_STYLE);
 
     connect(btn_back, &QPushButton::clicked, this, [this]() {
+        parser_->SaveDeck(currentDeck_);
         stackedWidget->setCurrentWidget(menuPage);
     });
     connect(add, &QPushButton::clicked, this, [this, question_text, answer_text]() {
