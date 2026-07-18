@@ -5,7 +5,7 @@ A C++ program for memorizing information using flashcards.
 ## Features
 - Create and delete decks
 - Add and remove cards
-- Persistent storage (.txt files)
+- Persistent storage (.json files)
 - Save progress
 - Reset progress
 
