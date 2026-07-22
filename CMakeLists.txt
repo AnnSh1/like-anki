@@ -21,6 +21,10 @@ qt_add_executable(like-anki
     src/card.h
     src/parser.cpp
     src/parser.h
+    src/json.cpp
+    src/json.h
+    src/json_builder.cpp
+    src/json_builder.h
     resources/res.qrc
 )
 
